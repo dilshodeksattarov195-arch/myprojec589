@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "smsvtringify",
+        "uuid": 3829089,
+        "checksum": "id6862"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
